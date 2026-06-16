@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  background-color: #0A0A0B;
+  color: #E5E7EB;
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background-color: #2A2E38;
+  border-radius: 4px;
+}
+.scrollbar-thin::-webkit-scrollbar-track {
+  background-color: transparent;
+}
+
+/* Markdown */
+.prose-invert pre {
+  background-color: #0d1117 !important;
+  border: 1px solid #1F222A;
+  border-radius: 8px;
+  padding: 12px 14px;
+  overflow-x: auto;
+}
+.prose-invert code {
+  font-family: "JetBrains Mono", "Fira Code", Menlo, monospace;
+  font-size: 13px;
+}
+.prose-invert p { margin: 6px 0; }
+.prose-invert ul { list-style: disc; padding-left: 20px; }
+.prose-invert ol { list-style: decimal; padding-left: 20px; }
+.prose-invert h1, .prose-invert h2, .prose-invert h3 {
+  font-weight: 600;
+  margin-top: 12px;
+}
